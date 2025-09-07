@@ -1,0 +1,37 @@
+# Django and REST framework
+Django>=4.2.0,<5.0.0
+djangorestframework>=3.14.0
+drf-yasg>=1.21.7  # Swagger documentation
+psycopg2-binary>=2.9.9  # PostgreSQL adapter
+
+# AWS S3
+boto3>=1.28.0
+django-storages>=1.14.0
+
+# Video processing
+python-vimeo==0.1.0
+moviepy>=0.1.3  # Corrected from moviepi
+pydub>=0.25.1  # For audio extraction
+
+# AI and ML
+openai>=1.3.0  # For Whisper API
+google-generativeai>=0.3.0  # For Gemini AI
+langchain-core>=0.1.0  # Base LangChain functionality
+langchain-community>=0.0.10  # Community integrations
+langchain-text-splitters>=0.0.1  # For text chunking
+langchain-openai>=0.0.1  # OpenAI integration
+langchain-google-genai>=0.0.1  # Google Gemini integration
+
+# Vector databases
+faiss-cpu>=1.7.4  # For development
+chromadb>=0.4.18  # Corrected from chromaddb
+
+# Utilities
+python-dotenv>=1.0.0
+gunicorn>=21.2.0  # For production deployment
+celery>=5.3.4  # For async task processing
+redis>=5.0.0  # For Celery broker
+
+# Testing
+pytest>=7.4.0
+pytest-django>=4.5.2
